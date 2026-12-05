@@ -99,6 +99,7 @@ The project simulates a traditional hosting migration scenario and demonstrates 
 - Verified all three sample employee records.
 - Successfully restored the custom website homepage on EC2.
 - Accessed the migrated website through the EC2 public IP.
+- The public IP is intentionally visible in the website screenshot as evidence of successful connectivity testing. The EC2 instance was terminated    after the lab to eliminate ongoing instance costs and reduce the security exposure associated with leaving the test server running.
 - Confirmed EC2 system, instance, and EBS status checks passed.
 - Verified CloudWatch metrics and configured an SNS notification topic.
 
