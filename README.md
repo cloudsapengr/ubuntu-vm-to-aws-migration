@@ -126,6 +126,30 @@ No real company production data was used.
 
 AWS resources used in this project may incur charges. Resources should be reviewed and cleaned up after completing the lab.
 
+
+## Project Screenshots
+
+### 1. VPC Network Architecture
+![VPC Resource Map](screenshots/01-vpc-resource-map.png)
+
+### 2. EC2 Web Server
+![EC2 Instance](screenshots/02-ec2-instance.png)
+
+### 3. Amazon RDS Database
+![RDS Database](screenshots/03-rds-database.png)
+
+### 4. Amazon S3 Backup Bucket
+![S3 Backup Bucket](screenshots/04-s3-backup-bucket.png)
+
+### 5. IAM Role and Permissions
+![IAM EC2 S3 Role](screenshots/05-iam-ec2-s3-role.png)
+
+### 6. CloudWatch CPU Alarm
+![CloudWatch CPU Alarm](screenshots/06-cloudwatch-cpu-alarm.png)
+
+### 7. Migrated Website on EC2
+![Migrated ABC Company Website](screenshots/07-migrated-website.png)
+
 ---
 
 **Project:** Ubuntu VM to AWS Migration  
